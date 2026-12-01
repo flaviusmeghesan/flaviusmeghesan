@@ -21,7 +21,7 @@ tackle challenging tasks.<br/><br/>
 
 ## ⚡️ A Few Things
 
-- 🔭 I’m currently working at De'Longhi Group and on my side projects **😃**
+- 🔭 I’m currently working at Betfair Romania Development Fanduel Division and on my side projects **😃**
 - <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  I enjoy working on
   - 💻 Software Development and Programming
   - 🚀 Automation and Applied Informatics
